@@ -1,0 +1,2 @@
+Nmkoder 1.10 base tools|file:bin\av1an\av1an.exe;bin\av1an.exe|url:https://github.com/n00mkrad/nmkoder/releases
+Current FFmpeg|file:bin\ffmpeg.exe|ps1:Update-FFmpeg.ps1
